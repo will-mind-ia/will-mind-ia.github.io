@@ -37,9 +37,11 @@ h2{font-size:23px;margin-bottom:14px}
 .novo img{width:100%;aspect-ratio:27/40;object-fit:cover;border-radius:13px;display:block}
 .novo span{color:#ffb26b;font-weight:500;font-size:14px}
 .novo h2{font-size:clamp(20px,5.6vw,27px);margin:6px 0 18px}
-.novo b,.bt{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 20px;border-radius:12px;background:var(--org);color:#1b0c00;font:600 16px Poppins,sans-serif;border:0;cursor:pointer}
-.blog{margin-top:14px;background:#fdf0df;border-color:#fdf0df;color:#0a1435}
-.blog img{aspect-ratio:1}.blog span{color:#a34700}.blog h2{margin-bottom:14px}.blog b{background:#0a1435;color:#fff}
+.novo b,.blog b,.bt{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 20px;border-radius:12px;background:var(--org);color:#1b0c00;font:600 16px Poppins,sans-serif;border:0;cursor:pointer}
+.blog{display:block;margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none}
+.blog img{display:block;width:100%;height:auto}
+.blog div{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:18px}
+.blog h2{flex:1 1 190px;font-size:20px;margin:0}
 .ped{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:12px}
 .ped h3{font-size:17px}
 .ped p{color:var(--soft);margin:8px 0 14px;font-size:15px}
@@ -72,9 +74,9 @@ footer{margin-top:34px;text-align:center;color:var(--soft);font-size:13px}
 <img id="nCapa" src="img/v03.jpg" alt="">
 <div><span>Vídeo mais novo</span><h2 id="nTit">Claude responde qualquer coisa? Peça assim</h2><b>Assistir agora</b></div>
 </a>
-<a class="novo blog" href="https://will-mind-ia.blogspot.com/">
-<img src="img/blog.jpg" alt="">
-<div><span>Blog</span><h2>Guias e notícias de IA, explicados</h2><b>Ler o blog</b></div>
+<a class="blog" href="https://will-mind-ia.blogspot.com/">
+<img src="img/blog-no-ar.jpg" width="1080" height="1080" alt="Nosso blog está no ar: matérias grátis de Claude e IA sem complicação">
+<div><h2>Guias e notícias de IA, explicados</h2><b>Ler o blog</b></div>
 </a>
 <section>
 <h2>Copie o pedido e cole na IA</h2>
